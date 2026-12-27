@@ -1,0 +1,14 @@
+node_modules
+.next
+.env*
+!.env.example
+
+node_modules/
+.next/
+.env*
+!.env.example
+.wrangler/
+*.zip
+*.bak*
+phase1-preview/
+phase2-preview/
