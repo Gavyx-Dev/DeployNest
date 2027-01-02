@@ -13,7 +13,7 @@ export default function NewProject() {
     <p className="break-all text-sm text-slate-400">{preview ? address(preview) : "Generated from the name"}</p>
     <label className="block">Source<select className={field} name="source"><option value="zip">ZIP</option><option value="github">GitHub</option></select></label>
     <label className="block">Framework<select className={field} name="framework"><option value="static">HTML/CSS/JS</option><option value="react">React</option><option value="vite">Vite</option><option value="nextjs">Next.js</option><option value="node">Node.js</option></select></label>
-    <p className="text-sm text-slate-400">This records your plan. No framework can be deployed yet.</p>
+    <p className="text-sm text-slate-400">Only HTML/CSS/JS sites can be published now. Upload the ZIP from the Projects page.</p>
     {error && <p role="alert" className="text-red-300">{error}</p>}
     <button className={btn} disabled={busy}>{busy ? "Saving…" : "Save project"}</button></form>;
 }

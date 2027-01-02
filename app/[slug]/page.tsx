@@ -7,7 +7,7 @@ export default async function Page({ params, searchParams }: { params: Promise<{
   const { slug } = await params; if (!Object.hasOwn(titles, slug)) notFound();
   const { m } = await searchParams;
   return <main className="mx-auto max-w-md p-5"><Logo/><div className={card+" mt-8"}><h1 className="text-2xl font-bold">{titles[slug]}</h1><Msg m={m}/>
-    {slug === "docs" ? <p className="mt-3 text-slate-300">Sign up, then create projects in the dashboard. They are saved to your account. Deployments arrive in Phase 3.</p> :
+    {slug === "docs" ? <p className="mt-3 text-slate-300">Sign up, then create projects in the dashboard. They are saved to your account. To publish, open Projects and upload a ZIP with index.html.</p> :
     <form action={auth} className="mt-4 space-y-4"><input type="hidden" name="mode" value={slug}/>
       {slug !== "reset-password" && <label className="block">Email<input className={field} name="email" type="email" autoComplete="email" required/></label>}
       {slug !== "forgot-password" && <label className="block">Password<input className={field} name="password" type="password" required minLength={slug==="login"?undefined:8} autoComplete={slug==="login"?"current-password":"new-password"}/></label>}
