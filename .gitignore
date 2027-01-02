@@ -12,3 +12,8 @@ node_modules/
 *.bak*
 phase1-preview/
 phase2-preview/
+
+# Local secrets and build files
+.dev.vars
+.open-next/
+*.tsbuildinfo
